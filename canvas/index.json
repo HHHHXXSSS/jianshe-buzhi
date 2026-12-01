@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "mainDocumentId": "main-design",
+  "boards": [
+    {
+      "id": "99d77650-3943-4468-9fc8-e3fc3dfd9c90",
+      "name": "箭射不止"
+    }
+  ],
+  "documents": [
+    {
+      "id": "main-design",
+      "title": "《箭射不止》主设计文档"
+    }
+  ]
+}
