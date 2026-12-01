@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "nodes": {
+    "main-doc": {
+      "x": 96,
+      "y": 96
+    },
+    "visual-brief": {
+      "x": 96,
+      "y": 576
+    },
+    "meta-brief": {
+      "x": 96,
+      "y": 1056
+    },
+    "verification": {
+      "x": 656,
+      "y": 96
+    },
+    "play-entry": {
+      "x": 656,
+      "y": 576
+    }
+  },
+  "viewport": {
+    "x": 64,
+    "y": -967.9999999999999,
+    "zoom": 1
+  },
+  "view": "canvas"
+}

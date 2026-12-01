@@ -1,0 +1,11 @@
+{
+  "name": "arrow-never-stops",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "箭射不止 — a browser auto-archer roguelike",
+  "scripts": {
+    "dev": "node tools/dev-server.mjs",
+    "build": "node tools/build.mjs"
+  }
+}
